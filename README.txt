@@ -1,14 +1,1 @@
-R S MICROCOAT WEBSITE
-
-Files: index.html, rs-hero.jpg, rs-logo.jpg
-
-Preview: Open index.html in a browser.
-
-Free publishing with GitHub Pages:
-1. Create a GitHub account and a public repository.
-2. Upload the three website files to the repository root.
-3. Open Settings > Pages > Build and deployment.
-4. Select Deploy from a branch, choose main and /(root), then Save.
-5. Your site will be available on your GitHub Pages URL.
-
-Notes: The enquiry button opens the visitor's email application. There is no backend form or data storage. The website has not been published online. A custom .com/.in domain is optional and may cost extra.
+UPDATED: Request a Quote now opens Gmail in a new tab. Alternative mailto link and copy-email button included. Upload index.html and rs-hero.jpg to the root of your GitHub Pages repository, replacing the old files. Gmail may not open a draft in some mobile browsers; the email link and copy button are fallbacks. No email is sent automatically.
